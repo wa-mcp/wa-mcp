@@ -16,7 +16,8 @@ This repository holds the plugin manifest and docs only. The server itself is cl
 
 **Server URL:** `https://server.wa-mcp.com/mcp` (Streamable HTTP, OAuth)
 
-- **Grok Build (formerly Cursor) / Grok Bot:** install WA MCP from the marketplace, or add it to your `mcp.json`:
+- **Grok Bot:** add the server URL above as a custom connector, then click **Connect** on the WA MCP page.
+- **Grok Build (formerly Cursor):** add it to your `mcp.json`:
 
   ```json
   {
@@ -83,6 +84,8 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `unlink_whatsapp` / `delete_account` | Unlinks your number or deletes your account |
 
 ## Plans
+
+This plugin is free and works on the free plan, with no card needed. Pro is optional.
 
 - **Free:** no time limit and no request cap. Reads, summarizes and searches 90 days of history, and sends text replies to people who've written to you. Messages you send on the free plan end with a visible "Sent via wa-mcp.com" line; the send tool's description says so, so your AI knows before it sends. Pro removes it. Every new number also starts with 1 hour of full Pro. Reminders are free on every plan.
 - **Pro** (US$9/month, US$7/month billed quarterly or US$4/month billed annually): no label, plus files, voice-note transcription, polls, scheduling, editing, reactions, deleting, and starting new conversations with send limits, and auto-reply (WA MCP notifies your own AI when someone writes to you, so it can answer; your AI sets it up and you turn it on in the web dashboard). Ask your AI to subscribe; it gives you a Stripe checkout link.

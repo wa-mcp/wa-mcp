@@ -1,14 +1,14 @@
 {
   "name": "wa-mcp",
   "displayName": "WA MCP",
-  "version": "1.0.0",
-  "description": "Connect your own WhatsApp to your AI: read and search chats, see what's unanswered, and send replies. Remote-only: connects to a closed-source server run by WA MCP (Bernardo Ruz, Canada) as a linked device, not Meta's official API. Your AI asks before sending. Independent; not affiliated with WhatsApp or Meta.",
+  "version": "1.0.1",
+  "description": "Connect your own WhatsApp to your AI: read and search chats, see what's unanswered, and send replies. Works on the free plan, no card needed. Remote-only: connects to a closed-source server run by WA MCP (Bernardo Ruz, Canada) as a linked device, not Meta's official API. Your AI asks before sending. Independent; not affiliated with WhatsApp or Meta.",
   "author": {
     "name": "WA MCP",
     "email": "support@wa-mcp.com"
   },
   "homepage": "https://wa-mcp.com/?utm_source=cursor&utm_medium=directory",
-  "repository": "https://github.com/bernardoruz/wa-mcp",
+  "repository": "https://github.com/wa-mcp/wa-mcp",
   "license": "MIT",
   "keywords": ["whatsapp", "messaging", "chat", "mcp", "productivity"],
   "logo": "assets/logo.png"
