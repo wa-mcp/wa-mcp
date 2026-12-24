@@ -73,7 +73,6 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `mark_as_read` / `mark_as_unread` | Marks a chat as read or unread |
 | `delete_chat` / `archive_chat` | Deletes or archives a whole chat |
 | `get_session_status` / `request_pairing_code` / `get_pairing_qr` / `restart_session` | Links WhatsApp and checks the connection |
-| `link_with_passkey` | Links WhatsApp when it asks for a passkey |
 | `manage_subscription` | Shows your plan |
 | `get_dashboard_link` | Gives a single-use link to your web dashboard (activity, scheduled messages, connected AIs, plan, auto-reply, sending limit, settings), optionally opening straight on one of those pages (admin keys) |
 | `manage_keys` | Shows what this key can do and makes it stricter; with an admin key, also lists, creates, changes and deletes your other keys |
