@@ -76,7 +76,7 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `manage_subscription` | Shows your plan |
 | `get_dashboard_link` | Gives a single-use link to your web dashboard (activity, scheduled messages, connected AIs, plan, auto-reply, sending limit, settings), optionally opening straight on one of those pages (admin keys) |
 | `manage_keys` | Shows what this key can do and makes it stricter; with an admin key, also lists, creates, changes and deletes your other keys |
-| `account_settings` | Shows or changes your time zone (used when scheduling) and the language WA MCP writes to you in, both guessed from your number, and whether we message you on WhatsApp when a scheduled message wasn't sent (on by default) |
+| `account_settings` | Shows or changes your time zone (used when scheduling) and the language WA MCP writes to you in, both guessed from your number, and which notices we send you on WhatsApp: a scheduled message wasn't sent or your auto-reply was turned off (both on by default), or a scheduled message was sent (off by default) |
 | `auto_reply` | Sets up auto-reply: WA MCP notifies your own AI when someone writes to you (e.g. a Grok Bot routine with a webhook trigger or a Claude scheduled task with an API trigger). An AI with an admin key saves its webhook address and who gets auto-replies, and turns it on once you've accepted the ban-risk warning in your dashboard (paid plan) |
 | `report_feedback` | Sends feedback or a bug report |
 | `leave_review` | Gives the link to leave a public review |
