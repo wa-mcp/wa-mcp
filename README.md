@@ -63,7 +63,7 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `download_media` | Opens a photo, voice note or document you received |
 | `transcribe_voice_note` | Turns voice notes into text |
 | `get_writing_style` | Samples of how you write, so drafts sound like you |
-| `send_message` | Sends a text, photo, video, voice note or document |
+| `send_message` | Sends a text, photo, video, voice note or document, including a file attached to the chat in ChatGPT |
 | `send_poll` | Sends a poll |
 | `post_status` | Posts a photo or video to your WhatsApp status, now or scheduled |
 | `schedule_message` | Schedules a message, once or repeating, in your time zone |
