@@ -68,7 +68,7 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `post_status` | Posts a photo or video to your WhatsApp status, now or scheduled |
 | `schedule_message` | Schedules a message, once or repeating, in your time zone |
 | `set_reminder` | Sets a reminder for you, once or repeating, sent to your WhatsApp from our WhatsApp number at that time (free on every plan) |
-| `list_scheduled_messages` / `cancel_scheduled_message` | Manages scheduled messages and reminders |
+| `list_scheduled_messages` / `edit_scheduled_message` / `cancel_scheduled_message` | Lists, changes or cancels scheduled messages and reminders |
 | `react_to_message` / `edit_message` / `delete_message` | Reacts to, edits or deletes a message |
 | `mark_as_read` / `mark_as_unread` | Marks a chat as read or unread |
 | `delete_chat` / `archive_chat` | Deletes or archives a whole chat |
